@@ -18,7 +18,7 @@ AdminFinder is an advanced tool designed to locate admin login pages on websites
 
 1. **Clone the Repository:**
    ```sh
-   git clone https://github.com/Amirprx3/AdminFinder.git
+   git clone https://github.com/S1L3NT3XPL01T/AdminFinder.git
    cd AdminFinder
 
 ### Install Dependencies:
@@ -83,7 +83,7 @@ The output displays the status of each path with color-coded indicators:
 [!] Blocked by WAF - URL: http://example.com/adm/
 ```
 # Author
-Developed by [Amirprx3](https://github.com/Amirprx3).
+Developed by [S1L3NT3XPL01T](https://github.com/S1L3NT3XPL01T).
 
 # License
 This project is open-source and available under the MIT License.
@@ -116,7 +116,7 @@ This project is open-source and available under the MIT License.
 # نصب
 ## دریافت مخزن:
 ```bash
-git clone https://github.com/Amirprx3/AdminFinder.git
+git clone https://github.com/S1L3NT3XPL01T/AdminFinder.git
 cd AdminFinder
 ```
 ## نصب پیش‌نیازها:
@@ -180,7 +180,7 @@ python adminfinder.py -u http://example.com -w custom_wordlist.txt -pf proxies.t
 
 # سازنده
 
-ساخته شده توسط [Amirprx3](https://github.com/Amirprx3)
+ساخته شده توسط [S1L3NT3XPL01T](https://github.com/S1L3NT3XPL01T)
 
 # مجوز
 این پروژه متن‌بازه و تحت مجوز MIT در دسترسه.
