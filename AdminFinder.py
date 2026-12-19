@@ -42,8 +42,8 @@ neonEffect(
 {r}  /_/ |_|\_,_//_/_/_//_//_//_//_/  /_//_//_/\_,_/ \__//_/   
 {p} -----------------------------------------------------------
   {g}Version | 2.0 - Advanced Admin Panel Finder
-  {w}MadeBy: @Amirprx3
-  {r}GitHub: https://github.com/Amirprx3
+  {w}MadeBy: @S1L3NT_3XPL01T
+  {r}GitHub: https://github.com/S1L3NT3XPL01T
 {p} -----------------------------------------------------------
 {w}
 '''
@@ -100,7 +100,7 @@ def is_404_page(content, base_content, base_title, base_length, response_url, or
     content_length = len(content)
     page_title = get_page_title(content)
 
-    if any(keyword in content_lower for keyword in ["404", "not found", "page not found", "error 404"]): # Amirprx3
+    if any(keyword in content_lower for keyword in ["404", "not found", "page not found", "error 404"]): # S1L3NT3XPL01T
         return True
     
     if response_url != original_url and response_url == base_url:
@@ -216,7 +216,7 @@ def scan_path(args):
 parser = argparse.ArgumentParser(description='AdminFinder Ultimate - Advanced Admin Panel Finder')
 parser.add_argument('-u', '--url', required=True, help='Target URL (with or without http:// or https://)')
 parser.add_argument('-d', '--default', action='store_true', help='Use default wordlist')
-parser.add_argument('-w', '--wordlist', help='Path to custom wordlist') # Amirprx3
+parser.add_argument('-w', '--wordlist', help='Path to custom wordlist') # S1L3NT3XPL01T
 parser.add_argument('-p', '--proxy', help='Single proxy (http://user:pass@host:port or socks5://...)')
 parser.add_argument('-pf', '--proxyfile', help='Path to proxy list file')
 parser.add_argument('-t', '--threads', type=int, default=10, help='Number of threads (default: 10)')
@@ -308,4 +308,4 @@ except KeyboardInterrupt:
     sys.exit(0)
 
 print(f"{g}<-----------------------------FINISHED----------------------------->{w}")
-# Amirprx3
+# S1L3NT3XPL01T
